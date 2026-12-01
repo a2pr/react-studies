@@ -23,6 +23,8 @@ export default function Main() {
     let ingredientsSection = <IngredientList ingredients={ingredients}
                                              toggleRecipeShown={toggleRecipeShown}></IngredientList>
 
+    //console.log(import.meta.env.VITE_ANTHROPIC_KEY)
+    //console.log(import.meta.env.VITE_HUGGING_KEY)
     return (
         <main>
             <form className="add-ingredient-form" action={addIngredient}>
