@@ -14,7 +14,12 @@ export default function Main() {
     }
 
     const recipeSection = React.useRef(null)
-    console.log(recipeSection)
+
+    React.useEffect(() => {
+        if (recipe !== '' && recipeSection.current !== null) {
+            recipeSection.current.scrollIntoView({behavior:'smooth'})
+        }
+    }, [recipe])
 
     async function getRecipe() {
         console.log('make request to ai')
@@ -29,7 +34,6 @@ export default function Main() {
 
     let ingredientsSection = <IngredientList ref={recipeSection} ingredients={ingredients}
                                              getRecipe={getRecipe}></IngredientList>
-
 
     return (
         <main>
