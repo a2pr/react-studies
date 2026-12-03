@@ -16,6 +16,7 @@
     "@anthropic-ai/sdk": "^1.15.0",
     "@huggingface/inference": "^4.13.33",
     "react": "^19.3.1",
+    "react-confetti": "^6.4.0",
     "react-dom": "^19.3.1",
     "react-markdown": "^10.1.0"
   },
